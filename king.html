@@ -1,21 +1,69 @@
+
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My First Website</title>
+    <title>Student Registration</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+        }
+
+        .container {
+            background-color: white;
+            width: 350px;
+            padding: 20px;
+            margin: 50px auto;
+            border-radius: 10px;
+        }
+
+        h1 {
+            text-align: center;
+            color: blue;
+        }
+
+        input {
+            width: 95%;
+            padding: 10px;
+            margin: 8px 0;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px;
+            width: 100%;
+            border: none;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Welcome to My Website</h1>
+    <div class="container">
 
-    <h2>Student Information</h2>
+        <h1>Register Here</h1>
 
-    <p>Name: Nigus Girma</p>
-    <p>ID: 171276</p>
-    <p>Department: Software</p>
+        <form>
 
-    <button onclick="alert('Welcome!')">
-        Click Me
-    </button>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Student ID</label>
+            <input type="text" placeholder="Enter your ID">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Password</label>
+            <input type="password" placeholder="Enter password">
+
+            <button type="submit">Register</button>
+
+        </form>
+
+    </div>
 
 </body>
 </html>
